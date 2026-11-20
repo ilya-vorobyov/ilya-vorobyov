@@ -2,7 +2,9 @@
 
 I'm Ilya, an AI Engineer with 4+ years of commercial experience building Python backend systems, including 1.5 years working on AI/LLM products.
 
-I design and ship AI assistants with RAG and agentic workflows, from retrieval and tool calling to evaluation and production monitoring. I use an AI-first development process: define requirements and acceptance criteria, work with Claude Code on implementation and review, and validate the architecture and results myself.
+I build and ship AI assistants with LangGraph, LangChain, and Qdrant: RAG, agentic workflows, quality evaluation, and production monitoring. I also develop backend services with FastAPI, PostgreSQL, and Kafka.
+
+I use an AI-first development process: define requirements and acceptance criteria, use Claude Code for implementation and review, and validate the architecture and results myself.
 
 [Stepik](https://stepik.org/users/508653223/profile)
 
