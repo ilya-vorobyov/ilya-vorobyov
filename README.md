@@ -6,8 +6,6 @@ I build and ship AI assistants with LangGraph, LangChain, and Qdrant: RAG, agent
 
 I use an AI-first development process: define requirements and acceptance criteria, use Claude Code for implementation and review, and validate the architecture and results myself.
 
-[Stepik](https://stepik.org/users/508653223/profile)
-
 ## 🚀 Core Stack
 
 [![My Skills](https://skillicons.dev/icons?i=py,fastapi,postgresql,redis,kafka,rabbitmq,docker,kubernetes,prometheus,grafana)](https://skillicons.dev)
