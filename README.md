@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm Ilya, an AI Engineer with 4+ years of commercial experience building Python backend systems, including 1.5 years working on AI/LLM products.
+I'm Iliya, an AI Engineer with 4+ years of commercial experience building Python backend systems, including 1.5 years working on AI/LLM products.
 
 I build and ship AI assistants with LangGraph, LangChain, and Qdrant: RAG, agentic workflows, quality evaluation, and production monitoring. I also develop backend services with FastAPI, PostgreSQL, and Kafka.
 
